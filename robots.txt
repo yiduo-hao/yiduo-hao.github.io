@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://yiduohao.github.io/sitemap.xml
+Sitemap: https://yiduo-hao.github.io/sitemap.xml
