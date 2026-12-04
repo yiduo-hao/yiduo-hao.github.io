@@ -77,7 +77,9 @@ jobs:
         run: |
           pip3 install --upgrade jupyter
           export JEKYLL_ENV=production
-          bundle exec jekyll build --lsi
+          # Serve from whichever <owner>.github.io repo this runs in, so the same code deploys to both sites
+          echo "url: https://${{ github.repository_owner }}.github.io" > _config.deploy.yml
+          bundle exec jekyll build --lsi --config _config.yml,_config.deploy.yml
       - name: Purge unused CSS 🧹
         run: |
           npm install -g purgecss
