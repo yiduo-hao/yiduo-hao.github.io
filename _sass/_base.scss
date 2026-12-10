@@ -704,9 +704,19 @@ footer.sticky-bottom {
 
       .title {
         font-weight: bolder;
+        text-wrap: balance;
       }
 
       .author {
+        // fill lines normally; only avoid a lone name on the last line
+        text-wrap: pretty;
+
+        em,
+        a,
+        .author-name {
+          white-space: nowrap;
+        }
+
         a {
           border-bottom: 1px dashed var(--global-theme-color);
 
