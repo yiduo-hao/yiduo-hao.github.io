@@ -40,14 +40,6 @@ layout: default
 
     <div class="clearfix">{{ content }}</div>
 
-    <!-- Social -->
-    {% if page.social %}
-      <div class="social" align="left">
-        <div class="contact-icons" align="left">{% include social.liquid %}</div>
-        <div class="contact-note" align="left">{{ site.contact_note }}</div>
-      </div>
-    {% endif %}
-    
     <!-- News -->
     {% if page.news and site.announcements.enabled %}
       <h2>

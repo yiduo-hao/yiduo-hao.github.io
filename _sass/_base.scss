@@ -292,9 +292,11 @@ blockquote {
   .navbar-brand.social {
     padding-bottom: 0;
     padding-top: 0;
-    font-size: 1.7rem;
+    font-size: 1.9rem;
 
     a {
+      margin-right: 0.6rem;
+
       i::before {
         color: var(--global-text-color);
         transition-property: all 0.2s ease-in-out;
@@ -358,6 +360,18 @@ blockquote {
   &:hover {
     color: var(--global-hover-color);
   }
+}
+
+// About page: internship note
+
+.seeking {
+  display: flow-root; // stay beside the photo instead of wrapping under it
+  color: #e03131;
+  font-weight: 600;
+}
+
+html[data-theme="dark"] .seeking {
+  color: #ff6b6b;
 }
 
 // Social (bottom)
