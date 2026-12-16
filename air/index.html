@@ -7,7 +7,7 @@
   <title>Acoustic Inverse Rendering for Room Reconstruction</title>
   <meta property="og:title" content="Acoustic Inverse Rendering for Room Reconstruction">
   <meta property="og:description" content="Recovering 360° room geometry and reflectance from a single room impulse response. NeurIPS 2026.">
-  <meta property="og:image" content="/AIR/img/method.webp">
+  <meta property="og:image" content="/air/img/method.webp">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,7 +43,7 @@
       .author-list .author-block { margin: 0 0.2rem; }
     }
 
-    .core-note { color: #6b6b6b; margin-top: 0.15rem; }
+    .core-note { color: #6b6b6b; margin-top: 0.15rem; font-size: 0.85rem; }
 
     .publication-venue { color: #555; font-weight: 500; margin-top: 0.5rem; }
 
@@ -124,6 +124,19 @@
     .mini img, .stack img { width: 100%; display: block; border: 1px solid #eee; }
     .stack { display: grid; gap: 10px; }
 
+    /* ---------- vertical rhythm: one gap between all sections ---------- */
+    :root { --gap: 4.5rem; --subgap: 3rem; }
+    .hero-body { padding: 3rem 1.5rem 0; }
+    .teaser .hero-body { padding-top: 2rem; }
+    .section { padding: var(--gap) 1.5rem 0; }
+    .footer { margin-top: var(--gap); }
+    @media screen and (max-width: 768px) { :root { --gap: 3.5rem; --subgap: 2.5rem; } }
+
+    /* ---------- footer (Bulma default is 3rem top, 6rem bottom) ---------- */
+    .footer { padding: 1.75rem 1.5rem; }
+    .footer .content p { font-size: 0.9rem; }
+    .footer .content p:not(:last-child) { margin-bottom: 0.25rem; }
+
     /* ---------- bibtex ---------- */
     .bib { position: relative; }
     .bib pre { font-size: 0.85rem; padding: 1.25rem 1.5rem; }
@@ -168,7 +181,7 @@
             <span class="author-block"><sup>1</sup>University of Pennsylvania</span>
             <span class="author-block"><sup>2</sup>University of Illinois Urbana-Champaign</span>
           </div>
-          <div class="is-size-6 publication-authors core-note">
+          <div class="publication-authors core-note">
             <span class="author-block"><sup>†</sup>Core contributors</span>
           </div>
 
@@ -257,7 +270,7 @@
 </section>
 
 <!-- ===== Why hard ===== -->
-<section class="section" style="padding-top: 0;">
+<section class="section">
   <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
@@ -288,7 +301,7 @@
 </section>
 
 <!-- ===== Method ===== -->
-<section class="section" style="padding-top: 0;">
+<section class="section">
   <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column">
@@ -329,7 +342,7 @@
 </section>
 
 <!-- ===== Results ===== -->
-<section class="section" style="padding-top: 0;">
+<section class="section">
   <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column">
@@ -383,7 +396,7 @@
           </div>
         </figure>
 
-        <h3 class="title is-4" style="margin-top: 3rem;">Depth Accuracy</h3>
+        <h3 class="title is-4" style="margin-top: var(--subgap);">Depth Accuracy</h3>
         <div class="columns has-text-left">
           <div class="column">
             <table class="table results-table">
@@ -415,7 +428,7 @@
           </div>
         </div>
 
-        <div class="columns has-text-left" style="margin-top: 2rem;">
+        <div class="columns has-text-left" style="margin-top: calc(var(--subgap) - 1.5rem);">
           <div class="column">
             <h3 class="title is-4">Surface Reflectance</h3>
             <div class="content">
